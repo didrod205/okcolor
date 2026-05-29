@@ -4,11 +4,11 @@
 
 **Modern color for the web — OKLab/OKLCH color science and WCAG accessibility in one tiny, zero-dependency package.**
 
-[![npm version](https://img.shields.io/npm/v/okcolor.svg?color=success)](https://www.npmjs.com/package/okcolor)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/okcolor?label=gzip)](https://bundlephobia.com/package/okcolor)
+[![npm version](https://img.shields.io/npm/v/@didrod2539/okcolor.svg?color=success)](https://www.npmjs.com/package/@didrod2539/okcolor)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@didrod2539/okcolor?label=gzip)](https://bundlephobia.com/package/@didrod2539/okcolor)
 [![CI](https://github.com/didrod205/okcolor/actions/workflows/ci.yml/badge.svg)](https://github.com/didrod205/okcolor/actions/workflows/ci.yml)
-[![types](https://img.shields.io/npm/types/okcolor.svg)](https://www.npmjs.com/package/okcolor)
-[![license](https://img.shields.io/npm/l/okcolor.svg)](./LICENSE)
+[![types](https://img.shields.io/npm/types/@didrod2539/okcolor.svg)](https://www.npmjs.com/package/@didrod2539/okcolor)
+[![license](https://img.shields.io/npm/l/@didrod2539/okcolor.svg)](./LICENSE)
 
 </div>
 
@@ -19,7 +19,7 @@ in **OKLab** (perceptually uniform) and computes **WCAG** contrast exactly —
 in about 3 KB with zero dependencies.
 
 ```ts
-import { color, contrast, readableTextColor } from "okcolor";
+import { color, contrast, readableTextColor } from "@didrod2539/okcolor";
 
 color("#3498db").lighten(0.1).toHex();        // perceptual lightening, not HSL
 color("red").mix("blue").toHex();             // "#8c53a2" — clean OKLab midpoint
@@ -42,15 +42,19 @@ readableTextColor("#3498db").toHex();         // "#000000" — auto pick black/w
 ## Install
 
 ```bash
-npm install okcolor
-# or: pnpm add okcolor  /  yarn add okcolor  /  bun add okcolor
+npm install @didrod2539/okcolor
+# or: pnpm add @didrod2539/okcolor  /  yarn add @didrod2539/okcolor
 ```
+
+> Published under the `@didrod2539` npm scope (the unscoped name `okcolor` was
+> blocked by npm for being too close to `color`). The import name matches the
+> package name; everything else is identical.
 
 Ships ESM **and** CommonJS:
 
 ```ts
-import { color } from "okcolor";        // ESM / TypeScript
-const { color } = require("okcolor");   // CommonJS
+import { color } from "@didrod2539/okcolor";        // ESM / TypeScript
+const { color } = require("@didrod2539/okcolor");   // CommonJS
 ```
 
 ## Usage

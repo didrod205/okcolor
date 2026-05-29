@@ -1,6 +1,9 @@
 {
-  "name": "okcolor",
+  "name": "@didrod2539/okcolor",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Tiny, zero-dependency color toolkit with modern OKLab/OKLCH color science and WCAG accessibility. Parse, convert, mix perceptually, and check contrast. Works in Node, Deno, Bun and the browser.",
   "type": "module",
   "main": "./dist/index.js",
