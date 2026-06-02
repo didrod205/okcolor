@@ -57,6 +57,19 @@ import { color } from "@didrod2539/okcolor";        // ESM / TypeScript
 const { color } = require("@didrod2539/okcolor");   // CommonJS
 ```
 
+## CLI
+
+```bash
+npx @didrod2539/okcolor "#3b82f6"              # all formats + a swatch
+npx @didrod2539/okcolor convert rebeccapurple --to oklch
+npx @didrod2539/okcolor contrast "#fff" "#777" # ratio + WCAG (exit 1 if AA fails)
+npx @didrod2539/okcolor mix red blue           # perceptual OKLab midpoint
+npx @didrod2539/okcolor shades "#3b82f6"       # a lighten→darken ramp
+```
+
+The bundled command is **`okcolor`**. `contrast` exits non-zero when a pair
+fails WCAG AA — drop it into CI to guard your color tokens.
+
 ## Usage
 
 ### Parse & convert

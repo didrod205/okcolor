@@ -6,6 +6,12 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.0]
+
+### Added
+
+- **Command-line interface** (`okcolor` bin), zero-dependency: show a color in every format with a swatch, `convert --to`, `contrast` (WCAG AA/AAA verdict; exits 1 on AA fail for CI), `mix` (perceptual OKLab), `shades`, and `readable`.
+
 ## [0.1.0]
 
 ### Added
@@ -22,5 +28,6 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `oklch()` constructor, `contrast()` helper, `isValid()`.
 - Ships ESM + CJS with full TypeScript types.
 
-[Unreleased]: https://github.com/didrod205/okcolor/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/didrod205/okcolor/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/didrod205/okcolor/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/didrod205/okcolor/releases/tag/v0.1.0

@@ -1,6 +1,6 @@
 {
   "name": "@didrod2539/okcolor",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publishConfig": {
     "access": "public"
   },
@@ -45,7 +45,8 @@
     "a11y",
     "color-conversion",
     "palette",
-    "zero-dependency"
+    "zero-dependency",
+    "cli"
   ],
   "author": "didrod205 (https://github.com/didrod205)",
   "license": "MIT",
@@ -58,9 +59,13 @@
   },
   "homepage": "https://github.com/didrod205/okcolor#readme",
   "devDependencies": {
+    "@types/node": "^22.19.19",
     "@vitest/coverage-v8": "^2.1.8",
     "tsup": "^8.3.5",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
+  },
+  "bin": {
+    "okcolor": "./dist/cli.js"
   }
 }
